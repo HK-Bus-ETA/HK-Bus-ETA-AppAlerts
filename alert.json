@@ -1,22 +1,42 @@
 {
   "content": {
-    "zh": "2026年11月30日至2026年12月3日為配合國際刑警組織第94屆全體大會而實施的特別交通及運輸安排",
-    "en": "30/11/2026-03/12/2026 Special Traffic and Transport Arrangements for the 94th INTERPOL General Assembly"
+    "zh": "冬至、聖誕及新年期間服務安排",
+    "en": "Service Arrangement during Winter Solstice, Christmas & New Year"
   },
-  "validFrom": "2026-11-29T00:00:00",
-  "validTo": "2026-12-04T00:00:00",
-  "url": "https://www.td.gov.hk/filemanager/en/content_13/TDN_%20Interpol%202026_chi_revised.pdf",
-  "urlEn": "https://www.td.gov.hk/filemanager/en/content_13/TDN_%20Interpol%202026_eng.pdf",
+  "validFrom": "2026-12-22T00:00:00",
+  "validTo": "2027-01-04T02:00:00",
+  "url": "https://www.mtr.com.hk/archive/ch/pdf/traffic-news/service-enhancement_-Xmas-New-Year-2026-Msg1-ch.pdf",
+  "urlEn": "https://www.mtr.com.hk/archive/ch/pdf/traffic-news/service-enhancement_-Xmas-New-Year-2026-Msg1-en.pdf",
   "extras": [
     {
       "content": {
-        "zh": "",
-        "en": ""
+        "zh": "港鐵",
+        "en": "MTR"
       },
-      "validFrom": "2026-08-01T00:00:00",
-      "validTo": "2026-08-31T23:59:59",
-      "url": "",
-      "urlEn": ""
-    }
+      "validFrom": "2026-12-22T00:00:00",
+      "validTo": "2027-01-01T06:00:00",
+      "url": "https://www.mtr.com.hk/archive/ch/pdf/traffic-news/service-enhancement_-Xmas-New-Year-2026-Msg1-ch.pdf",
+      "urlEn": "https://www.mtr.com.hk/archive/ch/pdf/traffic-news/service-enhancement_-Xmas-New-Year-2026-Msg1-en.pdf"
+    },
+    {
+      "content": {
+        "zh": "九巴及龍運（下午繁忙時間）",
+        "en": "KMB & KWB (Afternoon Peak)"
+      },
+      "validFrom": "2026-12-22T00:00:00",
+      "validTo": "2027-01-01T06:00:00",
+      "url": "https://kmb.hk/storage/files/乘客通告︰冬至及平安夜特別服務安排_261222.pdf",
+      "urlEn": "https://kmb.hk/storage/files/乘客通告︰冬至及平安夜特別服務安排_261222.pdf"
+    },
+    {
+      "content": {
+        "zh": "城巴（下午繁忙時間）",
+        "en": "CTB (Afternoon Peak)"
+      },
+      "validFrom": "2026-12-22T00:00:00",
+      "validTo": "2027-01-01T06:00:00",
+      "url": "https://www.citybus.com.hk/en/uploadedFiles/Citybus%20Special%20Services%20at%20Winter%20Solstice,%20Christmas%20and%20New%20Year%E2%80%99s%20Eve%20Advanced%20Afternoon%20Peak%20Departures.pdf",
+      "urlEn": "https://www.citybus.com.hk/en/uploadedFiles/Citybus%20Special%20Services%20at%20Winter%20Solstice,%20Christmas%20and%20New%20Year%E2%80%99s%20Eve%20Advanced%20Afternoon%20Peak%20Departures.pdf"
+    },
   ]
 }
