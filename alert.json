@@ -17,6 +17,16 @@
       "validTo": "2027-01-31T23:59:59",
       "url": "https://app-alerts.hkbuseta.com/2027-bus-new-fare.html",
       "urlEn": "https://app-alerts.hkbuseta.com/2027-bus-new-fare.html"
+    },
+    {
+      "content": {
+        "zh": "為配合於2027年1月3日舉行的「2026/2027年度港島、九龍區百萬行」而實施的特別交通及運輸安排",
+        "en": "Special Traffic and Transport Arrangements for Hong Kong and Kowloon Walk for Millions 2026/2027 on 3 January 2027"
+      },
+      "validFrom": "2027-01-01T00:00:00",
+      "validTo": "2027-01-03T17:59:59",
+      "url": "https://www.td.gov.hk/filemanager/en/content_13/270103_TDN_Community%20Chest%20Walk_Full%20Chi.pdf",
+      "urlEn": "https://www.td.gov.hk/filemanager/en/content_13/270103_TDN_Community%20Chest%20Walk_Full%20Eng.pdf"
     }
   ]
 }
