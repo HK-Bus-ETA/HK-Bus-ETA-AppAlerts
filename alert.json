@@ -10,13 +10,13 @@
   "extras": [
     {
       "content": {
-        "zh": "",
-        "en": ""
+        "zh": "2027年1月3日巴士加價",
+        "en": "03/01/2027 Bus Fare Increase"
       },
-      "validFrom": "2026-08-01T00:00:00",
-      "validTo": "2026-08-31T23:59:59",
-      "url": "",
-      "urlEn": ""
+      "validFrom": "2027-01-01T00:00:00",
+      "validTo": "2027-01-31T23:59:59",
+      "url": "https://app-alerts.hkbuseta.com/2027-bus-new-fare.html",
+      "urlEn": "https://app-alerts.hkbuseta.com/2027-bus-new-fare.html"
     }
   ]
 }
